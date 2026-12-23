@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="UrbanWear — modern everyday clothing.">
+<title>UrbanWear | Clothing Store</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="topbar">COMPLIMENTARY SHIPPING ON ORDERS OVER $100 <span>·</span> NEW SEASON, NEW YOU</div>
+<header class="header">
+ <a class="brand" href="#"><span class="brand-icon">U</span> URBANWEAR</a>
+ <nav id="nav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#story">Our story</a></nav>
+ <div class="head-actions"><button class="search-open" id="focus-search" aria-label="Search">⌕</button><button class="bag-btn" id="open-cart">BAG <span id="bag-count">0</span></button><button class="hamb" id="hamb" aria-label="Menu">☰</button></div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-content"><p class="kicker">THE SPRING / SUMMER EDIT</p><h1>Style that<br><em>moves with you.</em></h1><p class="hero-desc">Thoughtful essentials. Effortless layers. Pieces made to feel like you, every day.</p><a class="dark-btn" href="#shop">SHOP THE COLLECTION <span>↗</span></a><div class="hero-caption">01 — EVERYDAY, ELEVATED</div></div>
+ <div class="hero-image"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85" alt="Friends wearing modern street fashion"><div class="image-stamp">NEW<br>SEASON</div></div>
+</section>
+<div class="benefits"><span>✳ CONSIDERED DESIGN</span><span>✳ QUALITY MATERIALS</span><span>✳ MADE FOR EVERY DAY</span><span>✳ EASY RETURNS</span></div>
+<section class="section" id="collections"><div class="section-head"><div><p class="kicker">FIND YOUR LOOK</p><h2>Shop by collection</h2></div><p class="subtle">A considered edit for every side of you.</p></div>
+<div class="collections">
+ <a class="collection women" href="#shop" data-jump="Women"><span>01 / THE EDIT</span><b>Womenswear</b><small>Explore collection ↗</small></a>
+ <a class="collection men" href="#shop" data-jump="Men"><span>02 / THE EDIT</span><b>Menswear</b><small>Explore collection ↗</small></a>
+ <a class="collection essentials" href="#shop" data-jump="Accessories"><span>03 / THE EDIT</span><b>Accessories</b><small>Explore collection ↗</small></a>
+</div></section>
+<section class="section shop-section" id="shop"><div class="section-head"><div><p class="kicker">THE URBANWEAR SELECTION</p><h2>Pieces to live in.</h2></div><div class="tools"><input id="search" type="search" placeholder="Search pieces..."><select id="filter"><option value="All">All pieces</option><option>Women</option><option>Men</option><option>Accessories</option></select></div></div>
+<div class="product-grid" id="products"></div></section>
+<section class="quote-section" id="story"><p class="kicker">OUR PHILOSOPHY</p><h2>Less, but<br><em>better.</em></h2><p>We believe getting dressed should feel easy. UrbanWear brings together versatile silhouettes, thoughtful details and everyday comfort — so you can focus on being you.</p><a href="#shop" class="under-link">DISCOVER YOUR EVERYDAY ↗</a></section>
+<section class="newsletter"><div><p class="kicker">A NOTE FROM US</p><h2>Good things<br>in your inbox.</h2><p>Get first access to new drops, thoughtful edits and 10% off your first order.</p></div><form id="newsletter-form"><label for="email">YOUR EMAIL ADDRESS</label><div class="email-row"><input id="email" type="email" placeholder="you@example.com" required><button type="submit">JOIN ↗</button></div><small>By subscribing, you agree to receive occasional updates.</small></form></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-icon">U</span> URBANWEAR</a><span>Wear what feels like you.</span><small>© 2026 UrbanWear. Demo storefront.</small></footer>
+<div class="shade" id="shade"></div>
+<aside class="cart" id="cart"><div class="cart-top"><div><p class="kicker">YOUR SELECTION</p><h3>Your bag <span id="cart-items-count">(0)</span></h3></div><button id="close-cart" aria-label="Close">✕</button></div><div class="cart-list" id="cart-list"></div><div class="cart-foot"><div class="subtotal"><span>Subtotal</span><b id="subtotal">$0.00</b></div><button class="dark-btn full" id="checkout">CONTINUE TO CHECKOUT ↗</button><small>Demo checkout — no payment will be taken.</small></div></aside>
+<div class="toast" id="toast"></div>
+<script src="js/products.js"></script><script src="js/app.js"></script>
+</body></html>
